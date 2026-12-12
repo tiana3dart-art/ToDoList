@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GigaCodeAgentSettings">
+    <option name="autoApproveEdits" value="true" />
+    <option name="autoApprovedCommands">
+      <list>
+        <Execute>
+          <option name="pattern" value="cd *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value=".\gradlew.bat assembleDebug --no-daemon" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="adb logcat *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$env:ANDROID_HOME" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Android/Sdk/platform-tools/adb.exe logcat *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Android/Sdk/platform-tools/adb.exe install *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$PROJECT_DIR$/gradlew.bat assembleDebug --no-daemon" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Remove-Item &quot;C:/Users/tanya/AndroidStudioProjects/ToDoList/app/src/main/java/com/example/todolist/ui/navigation/TaskViewModelFactory.kt&quot; -Force" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Android/Sdk/platform-tools/adb.exe shell *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Select-String -Pattern &quot;todolist|FATAL|crash|Exception|Error&quot; -CaseSensitive:$false" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Select-String -Pattern &quot;com.example.todolist&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Select-String todolist *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Select-String -Pattern &quot;FATAL|crash|Exception|todolist|AndroidRuntime|ActivityManager&quot; -CaseSensitive:$false" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Start-Sleep -Seconds 3" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$PROJECT_DIR$/gradlew.bat assembleDebug --no-daemon 2&gt;&amp;1" />
+        </Execute>
+      </list>
+    </option>
+    <option name="autoApprovedReads">
+      <list>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/*" />
+        </Read>
+      </list>
+    </option>
+  </component>
+</project>

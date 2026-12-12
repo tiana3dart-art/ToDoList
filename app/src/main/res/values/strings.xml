@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Список дел</string>
+    <string name="app_title">Мои задачи</string>
+    <string name="add_task_title">Новая задача</string>
+    <string name="edit_task_title">Изменить задачу</string>
+    <string name="task_hint">Название задачи</string>
+    <string name="priority_label">Приоритет</string>
+    <string name="priority_low">Низкий</string>
+    <string name="priority_medium">Средний</string>
+    <string name="priority_high">Высокий</string>
+    <string name="deadline_label">Дата и время</string>
+    <string name="deadline_placeholder">Выберите дату</string>
+    <string name="save_button">Сохранить</string>
+    <string name="cancel_button">Отмена</string>
+    <string name="no_tasks">Пока нет задач. Добавьте первую!</string>
+    <string name="delete_confirmation">Удалить задачу?</string>
+    <string name="task_deleted">Задача удалена</string>
+    <string name="task_saved">Задача сохранена</string>
+    <string name="reminder_channel_name">Напоминания о задачах</string>
+</resources>
